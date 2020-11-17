@@ -31,19 +31,19 @@ Reconvening on 13 January 2021
 
 | ID | Date raised | Description | Status | Responsible
 | ------------- | ------------- |------------- |------------- |------------- |
-| CRTD.01 | 04/11/20 | Knowledge article on Getmetrics time zone data collection | In progress | IH
-| CRTD.02 | 04/11/20 | Check standards to determine whether get metrics specifies midnight and time zones to clarify Manoj’s question on how data required in GetMetrics schema is calculated in time for ACCCs daily call. | | |	MV
+| CRTD.01 | 04/11/20 | Knowledge article on Getmetrics time zone data collection | | IH
+| CRTD.02 | 04/11/20 | Check standards to determine whether get metrics specifies midnight and time zones to clarify Manoj’s question on how data required in GetMetrics schema is calculated in time for ACCCs daily call. | Complete | MV
 | CRTD.03 | 04/11/20 | Interpretation of trend and use cases then for ACCC to draft knowledge article | In progress | IH
-| CRTD.04 | 04/11/20 | GitHub issue #154 - Accuracy requirement wrt Getmetrics – take to C&E | | IH
+| CRTD.04 | 04/11/20 | GitHub issue #154 - Accuracy requirement wrt Getmetrics – take to C&E | In Progress | IH
 | CRTD.05 | 04/11/20 | Ensure response to GetMetrics time zone questions is covered off in all forums. Need to check that Zendesk response matches response provided by ACCC | | IH
 | CRTD.06 | 04/11/20 | Respond on GitHub issue #298 - Reporting invocations and rejections in Get Metrics | In progress | MV
 | CRTD.07 | 04/11/20 | Follow up on availability of get metrics calls in CTS | Complete | EA
 | CRTD.08 | 04/11/20 | Advise on whether non-major banks can go live with V2 of GetMetrics instead of V1 for one month | In progress | MV & IH
-| CRTD.09 | 04/11/20 | Raise issue of unmeasurable latency with C&E. Latency between client and server is outside of your control, and if that is part of the NFR calculation, then you won’t be able to as you won’t have the data points. | | IH
-| CRTD.10 | 04/11/20 | Raise issue of significant outlier performance with C&E | | IH
-| CRTD.11 | 04/11/20 | Raise to DSB - should date, time, (timezone) of request be in the payload response? | | MV
+| CRTD.09 | 04/11/20 | Raise issue of unmeasurable latency with C&E. Latency between client and server is outside of your control, and if that is part of the NFR calculation, then you won’t be able to as you won’t have the data points. | Complete | IH
+| CRTD.10 | 04/11/20 | Raise issue of significant outlier performance with C&E | In Progress | IH
+| CRTD.11 | 04/11/20 | Raise to DSB - should date, time, (timezone) of request be in the payload response? | Complete | MV
 | CRTD.12 | 11/11/20 | Create ticket: Outline a kind of generic SSA strategy to how we manage change – post #141	 | | IH
-| CRTD.13 | 11/11/20 | Does #53 warrant a July release timeframe. | | IH
+| CRTD.13 | 11/11/20 | Does #53 warrant a July release timeframe. | In progress | IH
 | CRTD.14 | 11/11/20 | Send email around regarding the way the invite is set up, seeking advice on the preferred action to take	| Complete | EA
 				
 
