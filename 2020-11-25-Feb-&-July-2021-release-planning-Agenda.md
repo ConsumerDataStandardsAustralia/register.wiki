@@ -56,8 +56,7 @@ Reconvening on 13 January 2021
 | CRTD.14 | 11/11/20 | Send email around regarding the way the invite is set up, seeking advice on the preferred action to take	| Complete | EA
 
 
-## Open Items For Consultation
-This is the list of GitHub issues under consultation through this iteration
+
 ### GitHub Issues For Discussion
 
 **Use of Global CA as Root Authority**
@@ -66,6 +65,10 @@ https://github.com/cdr-register/register/issues/149
 **JWKS Key Management**
 https://github.com/cdr-register/register/issues/153
 
+
+## Open Items For Consultation
+This is the list of GitHub issues under consultation through this iteration
+https://github.com/cdr-register/register/projects/7
 
 ### July 2021 Analysis and Release Planning
 
