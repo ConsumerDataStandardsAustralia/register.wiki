@@ -23,6 +23,7 @@
 * Workshops
 * Education and Tooling
 * Documentation
+* Release Planning
 * Outstanding Actions
 * GitHub Issues For Discussion
 * Any other business
