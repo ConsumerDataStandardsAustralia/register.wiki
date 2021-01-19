@@ -80,6 +80,8 @@ https://github.com/cdr-register/register/issues/139
 **JWKS Key Management**
 https://github.com/cdr-register/register/issues/153
 
+**Clarification on Data Holder Brands**
+https://github.com/cdr-register/register/issues/124
 
 ## Open Items For Consultation
 This is the list of GitHub issues under consultation through this iteration
