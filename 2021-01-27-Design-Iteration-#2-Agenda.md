@@ -13,10 +13,9 @@
 
 ## Agenda
 * Introductions
-* 2021 Release Iteration Cadence/Schedule
-* Workshops
 * Documentation
-* Release Planning
+* Iteration Schedule
+* Prioritisation of Issues
 * Outstanding Actions
 * GitHub Issues For Discussion
 * Any other business
@@ -26,6 +25,12 @@
 * Allow for participants to join
 * Housekeeping
 * Overview, purpose and intended outcomes of the meeting
+
+
+## Documentation
+* CDR Register Metrics Collection article on CDR Support: https://cdr-support.zendesk.com/hc/en-us/articles/900005182383-CDR-Register-Metrics-Collection
+* V1.3.0 of the CDR Register Design published: https://cdr-register.github.io/register
+
 
 ## Iteration Schedule
 
@@ -38,7 +43,8 @@
 ### Prioritisation of issues
 1. Process to define priority and scope Q1 issues
 
-## Actions
+
+## Outstanding Actions
 
 | ID | Date raised | Description | Status | Responsible
 | ------------- | ------------- |------------- |------------- |------------- |
