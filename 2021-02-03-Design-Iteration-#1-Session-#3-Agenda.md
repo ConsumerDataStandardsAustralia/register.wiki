@@ -15,7 +15,7 @@
 * Introductions
 * Iteration Schedule
 * Outstanding Actions
-* Iteration GitHub issues
+* Issues for Consultation
 * Other GitHub Issues For Discussion
 * Any other business
 
@@ -71,7 +71,7 @@
 | CRTD.15 | 18/11/20 | CDS Issue #298: raise outage timeframe for resolution to C&E. Is it 24 hours or next business day? | Complete | IH
 
 
-## Iteration GitHub issues
+## Issues for Consultation
 
 ### Design Iteration #1
 | Issue # | Title | Status | Notes
@@ -98,13 +98,6 @@
 
 ## Other GitHub Issues For Discussion
 
-
-## Open Items For Consultation
-This is the list of GitHub issues under consultation through this iteration
-
-**Documentation Maintenance Iteration #2 project board:** https://github.com/cdr-register/register/projects/9
-
-**Design Maintenance Iteration #1 project board:** https://github.com/cdr-register/register/projects/10
 
 
 ## Any other business
