@@ -71,6 +71,7 @@
 | CRTD.15 | 18/11/20 | CDS Issue #298: raise outage timeframe for resolution to C&E. Is it 24 hours or next business day? | Complete | IH
 
 
+
 ## Issues for Consultation
 
 ### Design Iteration #1
@@ -84,7 +85,9 @@
 | 133 | The x-v request headers appear to not have the right description | New | |
 | 113 | Feedback 113: Requirements for OCSP stapling and caching | Under analysis | CPS currently published however explicit caching requirements are not currently defined |
 | 160| Update swagger and SSA definitions to include maximum string lengths | Under analysis| Intent is to update the swagger and SSA definitions to explicitly define maximum string length for all fields|
+| 164| How register entities are archives needs to be specified | New| |
 | 138| Request to add Data Quality Email to RegisterDataHolderBrand | New| |
+
 
 ### Documentation Iteration #2
 | Issue # | Title | Status | Notes
