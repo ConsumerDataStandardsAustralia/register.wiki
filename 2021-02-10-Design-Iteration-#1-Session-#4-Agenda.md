@@ -42,7 +42,7 @@
 | ------------- | ------------- |------------- |------------- |------------- |
 | CRTD.17 | 18/11/20 | Issue #82 – Benefit from planning a workshop on this issue in the new year | In Progress | IH
 | CRTD.22 | 03/02/21 | Where do we get JWKS endpoints for SSA signature validation. They are not published | In Progress | IH
-
+| CRTD.23 | 03/02/21 | Specify boundaries on issues which relate to DSB so the same analysis isn't occurring in two different sessions | In Progress | IH
 
 	
 ## Closed Actions
