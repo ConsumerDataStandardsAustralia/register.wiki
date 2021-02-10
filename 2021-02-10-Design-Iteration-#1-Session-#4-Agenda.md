@@ -84,7 +84,7 @@
 | [133](https://github.com/cdr-register/register/issues/133) | The x-v request headers appear to not have the right description | New | |
 | [113](https://github.com/cdr-register/register/issues/113) | Feedback 113: Requirements for OCSP stapling and caching | Under analysis | CPS currently published however explicit caching requirements are not currently defined |
 | [160](https://github.com/cdr-register/register/issues/160)| Update swagger and SSA definitions to include maximum string lengths | Under analysis| Intent is to update the swagger and SSA definitions to explicitly define maximum string length for all fields|
-| [164](https://github.com/cdr-register/register/issues/164)| How register entities are archives needs to be specified | Under analysis | |
+| [164](https://github.com/cdr-register/register/issues/164)| How register entities are archives needs to be specified | Under analysis | Currently proposing a new archive state with a transition occurring after 2 years |
 | [138](https://github.com/cdr-register/register/issues/138)| Request to add Data Quality Email to RegisterDataHolderBrand | New| |
 
 
