@@ -1,7 +1,7 @@
 
 **Date and time:** 17/02/2021, 10am - 11.00pm AEST (11am - 12.00pm AEDT)
 
-**Chair:**  Elizabeth Arnold
+**Chair:**  Andrea Gibney
 **Lead:** Ivan Hosgood
 
 
@@ -103,7 +103,7 @@
 
 
 ## Other GitHub Issues For Discussion
-Issue 25 - returning SSAs as part of the DCR GET request: https://github.com/cdr-register/register/issues/25#issuecomment-779566105
+Issue 25 Comment - returning SSAs as part of the DCR GET request: https://github.com/cdr-register/register/issues/25#issuecomment-779566105
 
 
 ## Any other business
