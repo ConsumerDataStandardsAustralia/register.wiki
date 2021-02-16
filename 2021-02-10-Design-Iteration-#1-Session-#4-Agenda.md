@@ -1,5 +1,5 @@
 
-**Date and time:** 17/02/2021, 10am - 11.00pm AEST (11am - 12.00pm AEDT)
+**Date and time:** 10/02/2021, 10am - 11.00pm AEST (11am - 12.00pm AEDT)
 
 **Chair:**  Elizabeth Arnold
 **Lead:** Ivan Hosgood
@@ -41,11 +41,8 @@
 | ID | Date raised | Description | Status | Responsible
 | ------------- | ------------- |------------- |------------- |------------- |
 | CRTD.17 | 18/11/20 | Issue #82 – Benefit from planning a workshop on this issue in the new year | In Progress | IH
+| CRTD.22 | 03/02/21 | Where do we get JWKS endpoints for SSA signature validation. They are not published | In Progress | IH
 | CRTD.23 | 03/02/21 | Specify boundaries on issues which relate to DSB so the same analysis isn't occurring in two different sessions | In Progress | IH
-| CRTD.24 | 10/02/21 | Documentation can be enhanced to specify SSA signature checks use different JWKS endpoints to issued tokens | In Progress | IH
-| CRTD.25 | 10/02/21 | OpenID scopes handling during transition. Please refer to issue xx | In Progress | IH
-| CRTD.26 | 10/02/21 | Legal entity id and name values returned in a response. Please refer to issue xx | In Progress | IH
-| CRTD.27 | 10/02/21 | Provide guidance on the criteria to use when segregating endpoints between domains, meeting mTLS and TLS endpoint requirements | New | IH
 
 	
 ## Closed Actions
@@ -73,7 +70,6 @@
 | CRTD.18 | 18/11/20 | Will decommissioned software products / data recipient information be included in the endpoint for historical reference purposes?. Captured in Issue 164 | [Refer to 164](https://github.com/cdr-register/register/issues/164)| HC
 | CRTD.20 | 20/01/21 | Specify how PRD is conveyed across multiple brands - Raised as issue #162  | [Refer to 162](https://github.com/cdr-register/register/issues/162)| IH
 | CRTD.21 | 20/01/21 | Specify how retail vs business could be split across brands - Raised as issue #163  | [Refer to 163](https://github.com/cdr-register/register/issues/163) | IH
-| CRTD.22 | 03/02/21 | Where do we get JWKS endpoints for SSA signature validation. They are not published. Refer to issue [#110](https://github.com/cdr-register/register/issues/110) where improvements to the design are captured | [Refer to 110](https://github.com/cdr-register/register/issues/110)| IH
 
 ## Issues for Consultation
 
@@ -86,7 +82,7 @@
 | [142](https://github.com/cdr-register/register/issues/142) | SSAs will not be issued if mandatory fields are not populated. 422 error to be returned to ADR | Under analysis | Intent is to explicitly update the swagger with all error scenarios
 | [163](https://github.com/cdr-register/register/issues/163) | Clarification required on brand usage for retail vs business products | Under analysis | Retail and Business can be split as two entries in the CDR Register. Further work is outstanding to understand CX recommendations and the limitations of this model |
 | [133](https://github.com/cdr-register/register/issues/133) | The x-v request headers appear to not have the right description | New | |
-| [113](https://github.com/cdr-register/register/issues/113) | Feedback 113: Requirements for OCSP stapling and caching | Under analysis | CPS currently published however explicit caching requirements are not currently defined. Meetings are scheduled with DigiCert to help specify best practice |
+| [113](https://github.com/cdr-register/register/issues/113) | Feedback 113: Requirements for OCSP stapling and caching | Under analysis | CPS currently published however explicit caching requirements are not currently defined |
 | [160](https://github.com/cdr-register/register/issues/160)| Update swagger and SSA definitions to include maximum string lengths | Under analysis| Intent is to update the swagger and SSA definitions to explicitly define maximum string length for all fields|
 | [164](https://github.com/cdr-register/register/issues/164)| How register entities are archives needs to be specified | Under analysis | Currently proposing a new archive state with a transition occurring after 2 years |
 | [138](https://github.com/cdr-register/register/issues/138)| Request to add Data Quality Email to RegisterDataHolderBrand | New| |
