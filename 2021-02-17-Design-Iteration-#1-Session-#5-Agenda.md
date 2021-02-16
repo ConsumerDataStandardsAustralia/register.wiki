@@ -42,6 +42,10 @@
 | ------------- | ------------- |------------- |------------- |------------- |
 | CRTD.17 | 18/11/20 | Issue #82 – Benefit from planning a workshop on this issue in the new year | In Progress | IH
 | CRTD.23 | 03/02/21 | Specify boundaries on issues which relate to DSB so the same analysis isn't occurring in two different sessions | In Progress | IH
+| CRTD.24 | 10/02/21 | Documentation can be enhanced to specify SSA signature checks use different JWKS endpoints to issued tokens | In Progress | IH
+| CRTD.25 | 10/02/21 | OpenID scopes handling during transition. Please refer to issue xx | In Progress | IH
+| CRTD.26 | 10/02/21 | Legal entity id and name values returned in a response. Please refer to issue xx | In Progress | IH
+| CRTD.27 | 10/02/21 | Provide guidance on the criteria to use when segregating endpoints between domains, meeting mTLS and TLS endpoint requirements | New | IH
 
 	
 ## Closed Actions
