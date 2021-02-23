@@ -1,0 +1,110 @@
+
+**Date and time:** 24/02/2021, 10am - 11.00pm AEST (11am - 12.00pm AEDT)
+
+**Chair:**  Elizabeth Arnold
+
+**Lead:** Ivan Hosgood
+
+
+**Documentation Maintenance Iteration #2 project board:** https://github.com/cdr-register/register/projects/9
+
+**Design Maintenance Iteration #1 project board:** https://github.com/cdr-register/register/projects/10
+
+
+
+## Agenda
+* Introductions
+* Iteration Schedule
+* Outstanding Actions
+* Issues for Consultation
+* Other GitHub Issues For Discussion
+* Any other business
+
+
+## Introductions
+* Allow for participants to join
+* Housekeeping
+* Overview, purpose and intended outcomes of the meeting
+
+
+
+## Iteration Schedule
+
+| Phase | Period | Est Start Date | Details
+| ------------- | ------------- |------------- |------------- |
+| Backlog Grooming | 2 weeks | 18/01/21 | Collate candidate items and target those for analysis
+| Analysis Review and Consultation | 6 weeks | 01/02/21 | Consult on the resolution for each issue and target timeframe for all participants
+| Publishing of documentation, Update Summary and Retrospective | 2 weeks | 15/03/21 | Approval and publishing of documentation updates, Obtain feedback for next iteration
+
+
+## Outstanding Actions
+
+| ID | Date raised | Description | Status | Responsible
+| ------------- | ------------- |------------- |------------- |------------- |
+| CRTD.23 | 03/02/21 | Specify boundaries on issues which relate to DSB so the same analysis isn't occurring in two different sessions | Complete | IH
+| CRTD.24 | 10/02/21 | Documentation can be enhanced to specify SSA signature checks using different JWKS endpoints to issued tokens. <br /> Please refer to issue [#167](https://github.com/cdr-register/register/issues/167) | Complete | IH
+| CRTD.25 | 10/02/21 | OpenID scopes handling during transition. Please refer to issue [#165](https://github.com/cdr-register/register/issues/165) <br /> CDR Support article will be authored covering this scenario | In Progress | IH
+| CRTD.26 | 10/02/21 | Legal entity id and name values returned in a response. Please refer to issue [#166](https://github.com/cdr-register/register/issues/166) <br /> Documentation improvement identified and scheduled | Complete | IH
+| CRTD.27 | 10/02/21 | Provide guidance on the criteria to use when segregating endpoints between domains, meeting mTLS and TLS endpoint requirements | In Progress | IH
+
+	
+## Closed Actions
+
+| ID | Date raised | Description | Status | Responsible
+| ------------- | ------------- |------------- |------------- |------------- |
+| CRTD.02 | 04/11/20 | Check standards to determine whether get metrics specifies midnight and time zones to clarify Manoj’s question on how data required in GetMetrics schema is calculated in time for ACCCs daily call. | Complete | MV
+| CRTD.05 | 04/11/20 | Ensure response to GetMetrics time zone questions is covered off in all forums. Need to check that Zendesk response matches response provided by ACCC | Complete | IH
+| CRTD.06 | 04/11/20 | Respond on GitHub issue #298 - Reporting invocations and rejections in Get Metrics | Complete | MV & IH
+| CRTD.07 | 04/11/20 | Follow up on availability of get metrics calls in CTS | Complete | EA
+| CRTD.09 | 04/11/20 | Raise issue of unmeasurable latency with C&E. Latency between client and server is outside of your control, and if that is part of the NFR calculation, then you won’t be able to as you won’t have the data points. | Complete | IH
+| CRTD.11 | 04/11/20 | Raise to DSB - should date, time, (timezone) of request be in the payload response? | Complete | MV
+| CRTD.13 | 11/11/20 | Does #53 warrant a July release timeframe. | Complete | IH
+| CRTD.14 | 11/11/20 | Send email around regarding the way the invite is set up, seeking advice on the preferred action to take	| Complete | EA
+| CRTD.16 | 18/11/20 | Issue #139 – Add comment to state ACCC position | Complete | IH
+| CRTD.19 | 25/11/20 | Identify technical constraint for maximum field length for Software Product Description | Moved to Backlog | IH
+| CRTD.01 | 04/11/20 | Knowledge article on Getmetrics time zone data collection | Complete | IH
+| CRTD.03 | 04/11/20 | Interpretation of trend and use cases then for ACCC to draft knowledge article | Complete  | IH
+| CRTD.04 | 04/11/20 | GitHub issue #154 - Accuracy requirement wrt Getmetrics – take to C&E | Complete  | IH
+| CRTD.08 | 04/11/20 | Advise on whether non-major banks can go live with V2 of GetMetrics instead of V1 for one month | Complete | MV & IH
+| CRTD.10 | 04/11/20 | Raise issue of significant outlier performance with C&E | Complete | IH
+| CRTD.12 | 11/11/20 | Create ticket: Outline a kind of generic SSA strategy to how we manage change – Created post #161 | Complete | IH
+| CRTD.15 | 18/11/20 | CDS Issue #298: raise outage timeframe for resolution to C&E. Is it 24 hours or next business day? | Complete | IH
+| CRTD.19 | 20/01/21 | Specify how GetMetrics are to published across whitelabels - Highlighted in issue #124  | Complete | IH
+| CRTD.18 | 18/11/20 | Will decommissioned software products / data recipient information be included in the endpoint for historical reference purposes?. Captured in Issue 164 | [Refer to 164](https://github.com/cdr-register/register/issues/164)| HC
+| CRTD.20 | 20/01/21 | Specify how PRD is conveyed across multiple brands - Raised as issue #162  | [Refer to 162](https://github.com/cdr-register/register/issues/162)| IH
+| CRTD.21 | 20/01/21 | Specify how retail vs business could be split across brands - Raised as issue #163  | [Refer to 163](https://github.com/cdr-register/register/issues/163) | IH
+| CRTD.22 | 03/02/21 | Where do we get JWKS endpoints for SSA signature validation. They are not published. Refer to issue [#110](https://github.com/cdr-register/register/issues/110) where improvements to the design are captured | [Refer to 110](https://github.com/cdr-register/register/issues/110) | IH
+| CRTD.17 | 18/11/20 | - Issue [#82](https://github.com/cdr-register/register/issues/82) – Benefit from planning a workshop on this issue in the new year. <br /> - Standards Maintenance Issue [#367]( https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/367) raised for DSB to drive as part of Standards Maintenance Iteration #6 | Complete | IH
+
+## Issues for Consultation
+
+### Design Iteration #1
+| Issue # | Title | Status | Notes
+| ------------- | ------------- |------------- |------------- |
+| [139](https://github.com/cdr-register/register/issues/139) | Client Authentication Data Holder APIs called by the Register | Solution Proposed, awaiting feedback | - Require sufficient feedback from the community to have DSB tackle this as urgent. Feedback requested to be added to: https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/360 <br /> - DSB will drive this issue as part of their 6th maintenance iteration
+| [153](https://github.com/cdr-register/register/issues/153) | Request for Feedback: JWKS Key Management | Solution proposed | - Security review complete. Upper bound of 15 mins defined requesting this to be configurable. <br /> - Path to move from optional to mandatory to be defined.
+| [122](https://github.com/cdr-register/register/issues/122)| Standardise API payloads as per the CDS requirements | Under analysis | - Further work outstanding to define the versioning model. <br /> - Draft payload standard to be published for feedback
+| [142](https://github.com/cdr-register/register/issues/142) | SSAs will not be issued if mandatory fields are not populated. 422 error to be returned to ADR | Under analysis | Intent is to explicitly update the swagger with all error scenarios
+| [163](https://github.com/cdr-register/register/issues/163) | Clarification required on brand usage for retail vs business products | Solution proposed | Retail and Business can be split as two entries in the CDR Register. Issue [#168](https://github.com/cdr-register/register/issues/168) raised to track other scenarios |
+| [133](https://github.com/cdr-register/register/issues/133) | The x-v request headers appear to not have the right description | Under analysis| Transition path to mandatory x-v headers and x-min-v support currently being defined |
+| [113](https://github.com/cdr-register/register/issues/113) | Feedback 113: Requirements for OCSP stapling and caching | Under analysis | Draft currently in internal review. OCSP stapling not being included as a requirement |
+| [160](https://github.com/cdr-register/register/issues/160)| Update swagger and SSA definitions to include maximum string lengths | Under analysis| Intent is to update the swagger and SSA definitions to explicitly define maximum string length for all fields|
+| [164](https://github.com/cdr-register/register/issues/164)| How register entities are archives needs to be specified | Under analysis | - Currently proposing a new archive state with a transition occurring after 2 years <br /> - API definition to filter out archived data and provide means of retrieving archived data are currently being fleshed out |
+| [138](https://github.com/cdr-register/register/issues/138)| Request to add Data Quality Email to RegisterDataHolderBrand | New| |
+
+
+### Documentation Iteration #2
+| Issue # | Title | Status | Notes
+| ------------- | ------------- |------------- |------------- |
+| [161](https://github.com/cdr-register/register/issues/161) | Specify SSA Change Management Process | Under Analysis| Formalising process used for July 2021 changes|
+| [158](https://github.com/cdr-register/register/issues/158) | Documentation Improvement: Entity model should reflect GetMetrics collection per Brand | New | 
+| [150](https://github.com/cdr-register/register/issues/150) | legalEntityId and dataRecipientId are the same | New | 
+| [110](https://github.com/cdr-register/register/issues/110) | Register Swagger definition would benefit from documenting the infosec endpoints | Under Analysis | Have documented exposed production endpoints on the CDR Register. Swagger definitions will be published for these endpoints
+| [156](https://github.com/cdr-register/register/issues/156) | Improve documentation for DH to ADR calls | New | 
+| [166](https://github.com/cdr-register/register/issues/166) | Can registrations be updated using fields returned on the public Register APIs? #166 | New | 
+
+## Other GitHub Issues For Discussion
+Issue 25 Comment - returning SSAs as part of the DCR GET request: https://github.com/cdr-register/register/issues/25#issuecomment-779566105
+
+
+## Any other business
