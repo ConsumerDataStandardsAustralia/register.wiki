@@ -84,12 +84,12 @@
 | [139](https://github.com/cdr-register/register/issues/139) | Client Authentication Data Holder APIs called by the Register | Solution Proposed, awaiting feedback | - Require sufficient feedback from the community to have DSB tackle this as urgent. Feedback requested to be added to: https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues/360 <br /> - DSB will drive this issue as part of their 6th maintenance iteration
 | [153](https://github.com/cdr-register/register/issues/153) | Request for Feedback: JWKS Key Management | Solution proposed | - Security review complete. Upper bound of 15 mins defined requesting this to be configurable. <br /> - Path to move from optional to mandatory to be defined.
 | [122](https://github.com/cdr-register/register/issues/122)| Standardise API payloads as per the CDS requirements | Under analysis | - Further work outstanding to define the versioning model. <br /> - Draft payload standard to be published for feedback
-| [142](https://github.com/cdr-register/register/issues/142) | SSAs will not be issued if mandatory fields are not populated. 422 error to be returned to ADR | Under analysis | Intent is to explicitly update the swagger with all error scenarios
+| [142](https://github.com/cdr-register/register/issues/142) | SSAs will not be issued if mandatory fields are not populated. 422 error to be returned to ADR | Solution Proposed | Error scenarios currently catered for have been documented in the issue
 | [163](https://github.com/cdr-register/register/issues/163) | Clarification required on brand usage for retail vs business products | Solution proposed | Retail and Business can be split as two entries in the CDR Register. Issue [#168](https://github.com/cdr-register/register/issues/168) raised to track other scenarios |
 | [133](https://github.com/cdr-register/register/issues/133) | The x-v request headers appear to not have the right description | Under analysis| Transition path to mandatory x-v headers and x-min-v support currently being defined |
 | [113](https://github.com/cdr-register/register/issues/113) | Feedback 113: Requirements for OCSP stapling and caching | Under analysis | Draft currently in internal review. OCSP stapling not being included as a requirement |
 | [160](https://github.com/cdr-register/register/issues/160)| Update swagger and SSA definitions to include maximum string lengths | Under analysis| Intent is to update the swagger and SSA definitions to explicitly define maximum string length for all fields|
-| [164](https://github.com/cdr-register/register/issues/164)| How register entities are archives needs to be specified | Under analysis | - Currently proposing a new archive state with a transition occurring after 2 years <br /> - API definition to filter out archived data and provide means of retrieving archived data are currently being fleshed out |
+| [164](https://github.com/cdr-register/register/issues/164)| How register entities are archived needs to be specified | Under analysis | - Currently proposing a new archive state with a transition occurring after 2 years <br /> - API definition to filter out archived data and provide means of retrieving archived data are currently being fleshed out |
 | [138](https://github.com/cdr-register/register/issues/138)| Request to add Data Quality Email to RegisterDataHolderBrand | New| |
 
 
@@ -101,7 +101,9 @@
 | [150](https://github.com/cdr-register/register/issues/150) | legalEntityId and dataRecipientId are the same | New | 
 | [110](https://github.com/cdr-register/register/issues/110) | Register Swagger definition would benefit from documenting the infosec endpoints | Under Analysis | Have documented exposed production endpoints on the CDR Register. Swagger definitions will be published for these endpoints
 | [156](https://github.com/cdr-register/register/issues/156) | Improve documentation for DH to ADR calls | New | 
-| [166](https://github.com/cdr-register/register/issues/166) | Can registrations be updated using fields returned on the public Register APIs? #166 | New | 
+| [166](https://github.com/cdr-register/register/issues/166) | Can registrations be updated using fields returned on the public Register APIs? | In Progress | Position documented in issue awaiting feedback
+| [167](https://github.com/cdr-register/register/issues/167) | Improve documentation to specify which JWKS endpoints are used during Registration Flows | In Progress | 
+
 
 ## Other GitHub Issues For Discussion
 Issue 25 Comment - returning SSAs as part of the DCR GET request: https://github.com/cdr-register/register/issues/25#issuecomment-779566105
