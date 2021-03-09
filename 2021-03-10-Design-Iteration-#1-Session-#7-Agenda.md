@@ -35,7 +35,7 @@ We have extended phase 2 by 1 week to accommodate further analysis
 | Phase | Period | Est Start Date | Details
 | ------------- | ------------- |------------- |------------- |
 | Backlog Grooming | 2 weeks | 18/01/21 | Collate candidate items and target those for analysis
-| Analysis Review and Consultation | 7 weeks | 01/02/21 | Consult on the resolution for each issue and target timeframe for all participants
+| Analysis Review and Consultation | ~~6 weeks~~ <br/> 7 weeks | 01/02/21 | Consult on the resolution for each issue and target timeframe for all participants
 | Publishing of documentation, Update Summary and Retrospective | 2 weeks | ~~15/03/21~~ 22/03/21 | Approval and publishing of documentation updates, Obtain feedback for next iteration
 
 ## Upcoming Documentation
