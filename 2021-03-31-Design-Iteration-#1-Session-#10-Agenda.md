@@ -23,6 +23,7 @@
 * Outstanding Actions
 * Issues for Consultation
 * Other Issues For Discussion
+* Retrospective
 * Any other business
 
 
@@ -31,6 +32,7 @@
 * Housekeeping
 * Overview, purpose and intended outcomes of the meeting
 
+Due to the Easter break, the session scheduled for the 7th April has been cancelled.
 
 ## Iteration Schedule
 We ave entering the 1st week of the final phase of the iteration
@@ -127,5 +129,11 @@ We ave entering the 1st week of the final phase of the iteration
 
 
 ## Other Issues For Discussion
+
+## Retrospective
+* Design process
+* Cadence
+* Value as open forum
+* Overlap with Thursday Implementation meeting
 
 ## Any other business
