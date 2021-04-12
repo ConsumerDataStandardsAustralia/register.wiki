@@ -1,0 +1,66 @@
+
+**Date and time:** 14/04/2021, 10am - 11.00pm AEST
+
+**Chair:**  Elizabeth Arnold
+
+**Lead:** Ivan Hosgood
+
+
+**Documentation Maintenance Iteration #2 project board:** https://github.com/cdr-register/register/projects/11
+
+**CDR Register Design Reference:** https://cdr-register.github.io/register
+
+
+## Agenda
+* Introductions
+* Iteration Schedule
+* Upcoming Documentation
+* Outstanding Actions
+* Issues for Consultation
+* Issues For Discussion
+* Any other business
+
+
+## Introductions
+* Allow for participants to join
+* Housekeeping
+* Overview, purpose and intended outcomes of the meeting
+
+
+## Iteration Schedule
+Only emergency updates will be handled in this design iteration so no formal schedule to be defined
+
+
+## Upcoming Documentation
+- SSA Scopes and transition
+- White-labels in the CDR Register
+- sector_identifier_uri and the Pairwise Pseudonymous Identifier
+- JWKS endpoints in the ecosystem
+
+
+## Outstanding Actions
+
+| ID | Date raised | Description | Status | Responsible
+| ------------- | ------------- |------------- |------------- |------------- |
+| CRTD.25 | 10/02/21 | OpenID scopes handling during transition. Please refer to issue [#165](https://github.com/cdr-register/register/issues/165) <br /> CDR Support article will be authored covering this scenario | In Progress | IH
+| CRTD.27 | 10/02/21 | Provide guidance on the criteria to use when segregating endpoints between domains, meeting mTLS and TLS endpoint requirements | In Progress | IH
+| CRTD.28 | 10/03/21 | Provide guidance on Brands and white labels usage within the CDR Register. <br /> - Brands article published on this topic: https://cdr-support.zendesk.com/hc/en-us/articles/900005881263-Brands-in-the-Consumer-Data-Right-Ecosystem | Complete | IH
+| CRTD.29 | 10/03/21 | Provide guidance on `sector_identifier_uri` requirements, usage and impacts | New | IH
+
+	
+## Closed Actions this Iteration
+
+| ID | Date raised | Description | Status | Responsible
+| ------------- | ------------- |------------- |------------- |------------- |
+
+
+## Issues for Consultation
+
+### Design Iteration #2
+| Issue # | Title | Status | Notes
+| ------------- | ------------- |------------- |------------- |
+
+
+## Other Issues For Discussion
+
+## Any other business
