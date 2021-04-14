@@ -6,7 +6,7 @@
 **Lead:** Ivan Hosgood
 
 
-**Documentation Maintenance Iteration #2 project board:** https://github.com/cdr-register/register/projects/11
+**Design Maintenance Iteration #2 project board:** https://github.com/cdr-register/register/projects/11
 
 **CDR Register Design Reference:** https://cdr-register.github.io/register
 
