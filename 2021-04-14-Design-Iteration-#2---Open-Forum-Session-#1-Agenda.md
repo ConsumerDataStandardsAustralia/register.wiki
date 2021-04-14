@@ -33,7 +33,6 @@ Only emergency updates will be handled in this design iteration so no formal sch
 
 ## Upcoming Documentation
 - SSA Scopes and transition
-- White-labels in the CDR Register
 - sector_identifier_uri and the Pairwise Pseudonymous Identifier
 - JWKS endpoints in the ecosystem
 
@@ -59,7 +58,7 @@ Only emergency updates will be handled in this design iteration so no formal sch
 ### Design Iteration #2
 | Issue # | Title | Status | Notes
 | ------------- | ------------- |------------- |------------- |
-
+|[169](https://github.com/cdr-register/register/issues/169)|CDR Register OpenID Configuration does not specify token signing algorithm support | Under Analysis | Changes are not anticipated to impact participants|
 
 ## Other Issues For Discussion
 
