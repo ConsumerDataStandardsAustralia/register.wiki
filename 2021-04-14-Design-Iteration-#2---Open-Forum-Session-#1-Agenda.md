@@ -28,10 +28,11 @@
 
 
 ## Iteration Schedule
-Only emergency updates will be handled in this design iteration so no formal schedule to be defined
+Only urgent updates will be handled in this design iteration so no formal schedule to be defined
 
 
 ## Upcoming Documentation
+- V1.4.0 of the Register Design
 - SSA Scopes and transition
 - sector_identifier_uri and the Pairwise Pseudonymous Identifier
 - JWKS endpoints in the ecosystem
