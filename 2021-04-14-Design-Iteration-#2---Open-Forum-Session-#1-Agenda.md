@@ -1,5 +1,5 @@
 
-**Date and time:** 14/04/2021, 10am - 11.00pm AEST
+**Date and time:** 14/04/2021, 11am - 12.00pm AEST
 
 **Chair:**  Elizabeth Arnold
 
