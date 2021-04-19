@@ -46,7 +46,7 @@ Only urgent updates will be handled in this design iteration so no formal schedu
 | CRTD.27 | 10/02/21 | Provide guidance on the criteria to use when segregating endpoints between domains, meeting mTLS and TLS endpoint requirements | In Progress | IH
 | CRTD.29 | 10/03/21 | Provide guidance on `sector_identifier_uri` requirements, usage and impacts | New | IH
 | CRTD.30 | 31/03/21 | Provide guidance with DSB on calculation methodologies for GetMetrics | In Progress | IH
-
+| CRTD.31 | 14/04/21 | Provide guidance with DSB on JWKS rotation strategies | In Progress | IH
 	
 ## Closed Actions this Iteration
 
@@ -57,6 +57,7 @@ Only urgent updates will be handled in this design iteration so no formal schedu
 ## Issues for Consultation
 
 ### Design Iteration #2
+
 | Issue # | Title | Status | Notes
 | ------------- | ------------- |------------- |------------- |
 |[169](https://github.com/cdr-register/register/issues/169)| CDR Register OpenID Configuration does not specify token signing algorithm support | Under Analysis | Changes are not anticipated to impact participants|
@@ -66,8 +67,13 @@ Only urgent updates will be handled in this design iteration so no formal schedu
 |[84](https://github.com/cdr-register/register/issues/84)| RegistrationProperties states required software_roles property missing in definition | Under Analysis | Urgent change in-flight |
 
 
-
-
 ## Other Issues For Discussion
+* DSB on calculation methodologies for GetMetrics
+
+* JWKS Rotation strategies. 
+
+ACCC will not be making recommendations on key rotation strategies. Participants should make their own security assessments. There is already significant documentation published in the security industry on key management.
+[NIST recommendations for Key Management](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1r5.pdf#%5B%7B%22num%22%3A122%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C70%2C720%2C0%5D)
+
 
 ## Any other business
