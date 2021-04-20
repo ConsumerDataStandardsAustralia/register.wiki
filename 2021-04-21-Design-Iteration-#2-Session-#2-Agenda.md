@@ -46,7 +46,7 @@ Only urgent updates will be handled in this design iteration so no formal schedu
 | CRTD.27 | 10/02/21 | Provide guidance on the criteria to use when segregating endpoints between domains, meeting mTLS and TLS endpoint requirements | In Progress | IH
 | CRTD.29 | 10/03/21 | Provide guidance on `sector_identifier_uri` requirements, usage and impacts | New | IH
 | CRTD.30 | 31/03/21 | Provide guidance with DSB on calculation methodologies for GetMetrics | In Progress | IH
-| CRTD.31 | 14/04/21 | Provide guidance with DSB on JWKS rotation strategies | In Progress | IH
+| CRTD.31 | 14/04/21 | Provide guidance with DSB on JWKS rotation strategies | Complete | IH
 	
 ## Closed Actions this Iteration
 
