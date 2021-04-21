@@ -32,7 +32,7 @@ Only urgent updates will be handled in this design iteration so no formal schedu
 
 
 ## Upcoming Documentation
-- V1.4.0 of the Register Design
+- V1.4.0 / V1.4.1 of the Register Design
 - SSA Scopes and transition
 - sector_identifier_uri and the Pairwise Pseudonymous Identifier
 - JWKS endpoints in the ecosystem
