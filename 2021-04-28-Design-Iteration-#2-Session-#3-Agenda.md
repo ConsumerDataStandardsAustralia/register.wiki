@@ -42,9 +42,9 @@ Only urgent updates will be handled in this design iteration so no formal schedu
 
 | ID | Date raised | Description | Status | Responsible
 | ------------- | ------------- |------------- |------------- |------------- |
-| CRTD.25 | 10/02/21 | OpenID scopes handling during transition. Please refer to issue [#165](https://github.com/cdr-register/register/issues/165) <br /> CDR Support article will be authored covering this scenario | In Progress | IH
+| CRTD.25 | 10/02/21 | OpenID scopes handling during transition. Please refer to issue [#165](https://github.com/cdr-register/register/issues/165) <br /> CDR Support article will be authored covering this scenario | Under Review | IH
 | CRTD.27 | 10/02/21 | Provide guidance on the criteria to use when segregating endpoints between domains, meeting mTLS and TLS endpoint requirements | In Progress | IH
-| CRTD.29 | 10/03/21 | Provide guidance on `sector_identifier_uri` requirements, usage and impacts | In Progress| IH
+| CRTD.29 | 10/03/21 | Provide guidance on `sector_identifier_uri` requirements, usage and impacts | Under Review | IH
 | CRTD.30 | 31/03/21 | Provide guidance with DSB on calculation methodologies for GetMetrics | In Progress | IH
 | CRTD.32 | 21/04/21 | Define strategy for ecosystem to define JWKS key management best practice | In Progress | IH
 	
