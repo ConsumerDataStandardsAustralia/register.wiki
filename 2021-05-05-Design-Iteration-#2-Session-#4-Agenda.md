@@ -17,7 +17,7 @@
 * Upcoming Documentation
 * Outstanding Actions
 * Issues for Consultation
-* CTS Issues
+* CTS Support
 * Issues For Discussion
 * Any other business
 
@@ -71,7 +71,7 @@ Only urgent updates will be handled in this design iteration so no formal schedu
 |[173](https://github.com/cdr-register/register/issues/173)| SSA Definition does not include the `profile` scope | Under Analysis | Urgent change in-flight. SSA will be updates to include this scope. Expectation is that data holders should be able to handle the profile scope in the SSA once added. CTS can be used to validate this functionality |
 |[79](https://github.com/cdr-register/register/issues/79)| RegistrationProperties `request_object_signing_alg` is optional? | Under Analysis | Urgent change in-flight. Current thinking is that the `request_object_signing_alg` is required to align to the CDS and regardless of whether it is populated in the registration request, it still needs to be used. Currently performing analysis on the signing algorithm negotiation process and whether a change to required, an error returned or a default set |
 
-## CTS Issues
+## CTS Support
 
 
 ## Other Issues For Discussion
