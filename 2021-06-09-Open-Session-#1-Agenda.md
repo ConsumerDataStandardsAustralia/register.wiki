@@ -55,6 +55,9 @@ Provide a forum to address design, documentation and support questions to assist
 
 
 ## Issues for Discussion
+* Certificate validation
+* Requirement for `request_object_signing_alg` to be a mandatory return field
+* PUT flows for dynamic client registration 
 
 
 ## CTS Support
