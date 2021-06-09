@@ -44,7 +44,7 @@ Provide a forum to address design, documentation and support questions to assist
 | CRTD.37 | 02/06/21 | ACCC to look at improvements to encourage participant solutions to be built with greater lead time prior to compliance dates | New | IH
 | CRTD.38 | 02/06/21 | Provide a sequence diagram to illustrate how client authentication will work between the Register and the DH Admin API using the two authentication mechanisms. To publish on Zendesk  | New | IH
 | CRTD.39 | 02/06/21 | ACCC to consider testing strategy improvements for the ecosystem | New | IH
-| CRTD.40 | 02/06/21 | look at ways to improve documentation for test scenarios, test steps, and versions | New | NM/MR
+| CRTD.40 | 02/06/21 | look at ways to improve documentation for test scenarios, test steps, and versions | Defer to techops| NM/MR
 
 
 ## Closed Actions
