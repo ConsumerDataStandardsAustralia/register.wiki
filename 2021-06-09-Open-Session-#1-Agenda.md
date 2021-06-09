@@ -41,6 +41,10 @@ Provide a forum to address design, documentation and support questions to assist
 | CRTD.32 | 21/04/21 | Define strategy for ecosystem to define JWKS key management best practice | In Progress | IH
 | CRTD.33 | 12/05/21 | Collaborate on use cases for configuration changes in the ecosystem impacting consent | New | IH
 | CRTD.36 | 12/05/21 | Obtain feedback from techops on contacts ACCC engages for operational issues <br />https://cdr-support.zendesk.com/hc/en-us/articles/360004623095-ACCC-Communication-with-Participants| In Progress | EA
+| CRTD.37 | 02/06/21 | ACCC to look at improvements to encourage participant solutions to be built with greater lead time prior to compliance dates | New | IH
+| CRTD.38 | 02/06/21 | Provide a sequence diagram to illustrate how client authentication will work between the Register and the DH Admin API using the two authentication mechanisms. To publish on Zendesk  | New | IH
+| CRTD.39 | 02/06/21 | ACCC to consider testing strategy improvements for the ecosystem | New | IH
+| CRTD.40 | 02/06/21 | look at ways to improve documentation for test scenarios, test steps, and versions | New | NM/MR
 
 
 ## Closed Actions
