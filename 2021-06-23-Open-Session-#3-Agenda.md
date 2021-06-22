@@ -30,7 +30,6 @@
 Provide a forum to address design, documentation and support questions to assist with meeting July 2021 obligations
 
 ## Upcoming Documentation
-- Client Authentication CDR Register -> Data Holders: https://cdr-support.zendesk.com/hc/en-us/articles/4402358735503-CDR-Register-Client-Authentication
 - JWKS endpoints in the ecosystem
 
 
