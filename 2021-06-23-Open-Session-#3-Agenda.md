@@ -1,7 +1,7 @@
 
 **Date and time:** 23/06/2021, 11am - 12.00pm AEST
 
-**Chair:**  Elizabeth Arnold
+**Chair:**  Hopeson Chiao
 
 **Lead:** Ivan Hosgood
 
