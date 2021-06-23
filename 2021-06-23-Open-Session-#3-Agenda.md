@@ -57,7 +57,7 @@ Provide a forum to address design, documentation and support questions to assist
 ## Issues for Discussion
 * Feedback 180: Signing/Encryption algorithm negotiation use cases need to be explicitly defined [#180](https://github.com/cdr-register/register/issues/180)
 * Intermediate ACCC CA certificate presentation guidance required [#182](https://github.com/cdr-register/register/issues/182)
-* PPID & Sector_Identifier_Uri further work
+* PPID & Sector_Identifier_Uri further work: https://github.com/cdr-register/register/issues/183
 * CTS Testing and Change management requirements within the ecosystem
 
 
