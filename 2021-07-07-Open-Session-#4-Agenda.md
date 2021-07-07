@@ -12,6 +12,7 @@
 ## Agenda
 * Introductions
 * Goals
+* Design Process
 * Upcoming Documentation
 * Outstanding Actions
 * Issues for Discussion
@@ -26,6 +27,9 @@
 
 ## Goals
 Provide a forum to address design, documentation and support questions to assist with meeting July 2021 obligations
+
+## Design Process
+The next maintenance iteration is in planning and we will publish a cadence over the next couple of weeks
 
 ## Upcoming Documentation
 - JWKS in the ecosystem
