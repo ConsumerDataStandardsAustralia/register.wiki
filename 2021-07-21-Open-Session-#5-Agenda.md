@@ -54,6 +54,8 @@ Opportunity to describe testing criteria as part of the decision proposal / main
 | CRTD.37 | 02/06/21 | ACCC to look at improvements to encourage participant solutions to be built with greater lead time prior to compliance dates | In progress | IH
 | CRTD.39 | 02/06/21 | ACCC to consider testing strategy improvements for the ecosystem | New | IH
 | CRTD.42 | 09/06/21 | Provide guidance on ACCC CA intermediate certificate presentation| In Progress <br />Issue [#182](https://github.com/cdr-register/register/issues/182) raised | IH
+| CRTD.43 | 07/07/21 | JWKS endpoint behaving differently in CTS and production| Raised internally | IH
+
 
 ## Closed Actions
 
