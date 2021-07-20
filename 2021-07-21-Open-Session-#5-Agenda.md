@@ -48,12 +48,12 @@ Opportunity to describe testing criteria as part of the decision proposal / main
 
 | ID | Date raised | Description | Status | Responsible
 | ------------- | ------------- |------------- |------------- |------------- |
-| CRTD.27 | 10/02/21 | Provide guidance on the criteria to use when segregating endpoints between domains, meeting mTLS and TLS endpoint requirements | Complete | IH
+| CRTD.27 | 10/02/21 | Provide guidance on the criteria to use when segregating endpoints between domains, meeting mTLS and TLS endpoint requirements <br /> Published at: https://cdr-support.zendesk.com/hc/en-us/articles/4403929644559-Data-Holder-Endpoint-Configuration-on-the-CDR-Register| Complete | IH
 | CRTD.32 | 21/04/21 | Define strategy for ecosystem to define JWKS key management best practice | To be raised with DSB | IH
 | CRTD.33 | 12/05/21 | Collaborate on use cases for configuration changes in the ecosystem impacting consent | In Progress | IH
 | CRTD.37 | 02/06/21 | ACCC to look at improvements to encourage participant solutions to be built with greater lead time prior to compliance dates | In progress | IH
 | CRTD.39 | 02/06/21 | ACCC to consider testing strategy improvements for the ecosystem | New | IH
-| CRTD.42 | 09/06/21 | Provide guidance on ACCC CA intermediate certificate presentation| In Progress <br />Issue [#182](https://github.com/cdr-register/register/issues/182) raised | IH
+| CRTD.42 | 09/06/21 | Provide guidance on ACCC CA intermediate certificate presentation| In Progress <br />Issue [#182](https://github.com/cdr-register/register/issues/182) raised. Will be worked through the decision proposal process | IH
 | CRTD.43 | 07/07/21 | JWKS endpoint behaving differently in CTS and production| Raised internally | IH
 
 
