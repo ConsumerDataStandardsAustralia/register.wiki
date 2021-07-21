@@ -30,14 +30,15 @@
 Provide a forum to address design, documentation and support questions to assist with meeting July 2021 obligations
 
 ## Standards movement to CDS
-API standards being folded into the Consumer Data Standards
-Current big-ticket items to be addressed through the decision proposal process
-Maintenance process to be included in the CDS maintenance iterations
+* API standards being folded into the Consumer Data Standards
+* Current big-ticket items to be addressed through the decision proposal process
+* Maintenance process to be included in the CDS maintenance iterations
+* Frequency and types of sessions to be improved as we go
 
 ## Design Process
-Current forum to be used to discuss the details of each change, targeting test and architecture leaders
-CTS to be treated as a stakeholder for each proposed change
-Opportunity to describe testing criteria as part of the decision proposal / maintenance process
+* Current forum to be used to discuss the details of each change, targeting test and architecture leaders
+* CTS to be treated as a stakeholder for each proposed change
+* Opportunity to describe testing criteria as part of the decision proposal / maintenance process
 
 
 ## Upcoming Documentation
