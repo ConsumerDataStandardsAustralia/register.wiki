@@ -27,7 +27,7 @@
 * Overview, purpose and intended outcomes of the meeting
 
 ## Goals
-Provide a forum to address design, documentation and support questions to assist with meeting July 2021 obligations
+Provide a forum to address design, documentation and support questions to assist with meeting 2021 obligations
 
 ## Standards movement to CDS
 * API standards being folded into the Consumer Data Standards
