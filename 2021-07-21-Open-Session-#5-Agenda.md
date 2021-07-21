@@ -56,7 +56,7 @@ Provide a forum to address design, documentation and support questions to assist
 | CRTD.39 | 02/06/21 | ACCC to consider testing strategy improvements for the ecosystem | New | IH
 | CRTD.42 | 09/06/21 | Provide guidance on ACCC CA intermediate certificate presentation| In Progress <br />Issue [#182](https://github.com/cdr-register/register/issues/182) raised. Will be worked through the decision proposal process | IH
 | CRTD.43 | 07/07/21 | JWKS endpoint behaving differently in CTS and production| Raised internally | IH
-
+| CRTD.44 | 07/07/21 | CTS expecting scopes relevant for majors to be present in non-major responses| Further discussion required | IH
 
 ## Closed Actions
 
