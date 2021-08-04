@@ -38,7 +38,7 @@ Provide a forum to address design, documentation and support questions to assist
 * Current forum to be used to discuss the details of each change, targeting test and architecture leaders
 * CTS to be treated as a stakeholder for each proposed change
 * Opportunity to describe testing criteria as part of the decision proposal / maintenance process
-
+* Audit of current outstanding issues to transfer as work items to DSB
 
 ## Upcoming Documentation
 - JWKS in the ecosystem
