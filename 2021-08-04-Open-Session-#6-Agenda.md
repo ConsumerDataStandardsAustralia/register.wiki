@@ -54,6 +54,7 @@ Provide a forum to address design, documentation and support questions to assist
 | CRTD.39 | 02/06/21 | ACCC to consider testing strategy improvements for the ecosystem | New | IH
 | CRTD.44 | 07/07/21 | CTS expecting scopes relevant for majors to be present in non-major responses| Raised Internally | IH
 | CRTD.45 | 21/07/21 | Look at how to decouple test cases so that participants can execute them in parallel | Raised Internally | IH
+| CRTD.46 | 04/08/21 | Workarounds to complete CTS (ADR) | New / Raised Internally | IH
 
 ## Closed Actions
 
