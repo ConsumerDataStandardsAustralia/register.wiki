@@ -50,7 +50,7 @@ Provide a forum to address design, documentation and support questions to assist
 | ------------- | ------------- |------------- |------------- |------------- |
 | CRTD.32 | 21/04/21 | Define strategy for ecosystem to define JWKS key management best practice | On Hold | IH
 | CRTD.33 | 12/05/21 | Collaborate on use cases for configuration changes in the ecosystem impacting consent | In Progress | IH
-| CRTD.37 | 02/06/21 | ACCC to look at improvements to encourage participant solutions to be built with greater lead time prior to compliance dates | Convered in 37 | IH
+| CRTD.37 | 02/06/21 | ACCC to look at improvements to encourage participant solutions to be built with greater lead time prior to compliance dates | Covered in 37 | IH
 | CRTD.39 | 02/06/21 | ACCC to consider testing strategy improvements for the ecosystem | In Progress | IH
 
 ## Closed Actions
