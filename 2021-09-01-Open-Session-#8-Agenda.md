@@ -80,7 +80,7 @@ Provide a forum to address design, documentation and support questions to assist
 
 ## Issues for Discussion
 * Expectations for private key rotation when rotating a certificate [#185](https://github.com/cdr-register/register/issues/185)
-
+* JWT signature verification requirements [#186](https://github.com/cdr-register/register/issues/186)
 
 ## CTS Support
 Open forum to discuss CTS related issues
