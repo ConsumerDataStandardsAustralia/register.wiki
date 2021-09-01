@@ -1,0 +1,91 @@
+
+**Date and time:** 01/09/2021, 2:00pm - 3.00pm AEST
+
+**Chair:**  Hopeson Chiao
+
+**Lead:** Ivan Hosgood
+
+
+**CDR Register Design Reference:** https://cdr-register.github.io/register
+
+
+## Agenda
+* Introductions
+* Goals
+* Standards movement to DSB
+* Upcoming Documentation
+* Outstanding Actions
+* Upcoming Decision Proposals
+* Issues for Discussion
+* CTS Support
+* Presentation
+* Any other business
+
+
+## Introductions
+* Allow for participants to join
+* Housekeeping
+* Overview, purpose and intended outcomes of the meeting
+
+## Goals
+Provide a forum to address design, documentation and support questions to assist with meeting 2021 obligations
+
+## Standards movement to CDS
+* API standards being folded into the Consumer Data Standards. https://github.com/ConsumerDataStandardsAustralia/standards/issues/206
+* Current big-ticket items to be addressed through the decision proposal process
+* Maintenance process to be included in the CDS maintenance iterations
+* Frequency and types of sessions to be improved as we go
+
+## Design Process
+* Current forum to be used to discuss the details of each change, targeting test and architecture leaders
+* CTS to be treated as a stakeholder for each proposed change
+* Opportunity to describe testing criteria as part of the decision proposal / maintenance process
+* Audit of current outstanding issues to transfer as work items to DSB
+
+## Upcoming Documentation
+- JWKS in the ecosystem
+
+
+## Outstanding Actions
+
+| ID | Date raised | Description | Status | Responsible
+| ------------- | ------------- |------------- |------------- |------------- |
+| CRTD.32 | 21/04/21 | Define strategy for ecosystem to define JWKS key management best practice <br /> To be covered in the JWKS in ecosystem documentation | On Hold | IH
+| CRTD.33 | 12/05/21 | Collaborate on use cases for configuration changes in the ecosystem impacting consent. <br />Decision Proposal work to be scheduled for next quarter | On Hold | IH
+| CRTD.39 | 02/06/21 | ACCC to consider testing strategy improvements for the ecosystem | In Progress | IH
+
+## Closed Actions
+
+| ID | Date raised | Description | Status | Responsible
+| ------------- | ------------- |------------- |------------- |------------- |
+| CRTD.36 | 12/05/21 | Obtain feedback from techops on contacts ACCC engages for operational issues <br />https://cdr-support.zendesk.com/hc/en-us/articles/360004623095-ACCC-Communication-with-Participants| Complete | EA
+| CRTD.40 | 02/06/21 | look at ways to improve documentation for test scenarios, test steps, and versions | Defer to techops| NM/MR
+| CRTD.38 | 02/06/21 | Provide a sequence diagram to illustrate how client authentication will work between the Register and the DH Admin API using the two authentication mechanisms. To publish on Zendesk  | Complete - [Published](https://cdr-support.zendesk.com/hc/en-us/articles/4402358735503-CDR-Register-Client-Authentication) | IH
+| CRTD.41 | 09/06/21 | Update certificate validation requirements on Support Portal to explicitly say that client organisational metadata does not need to be validated  | Complete | IH
+| CRTD.27 | 10/02/21 | Provide guidance on the criteria to use when segregating endpoints between domains, meeting mTLS and TLS endpoint requirements <br /> Published at: https://cdr-support.zendesk.com/hc/en-us/articles/4403929644559-Data-Holder-Endpoint-Configuration-on-the-CDR-Register| Complete | IH
+| CRTD.42 | 09/06/21 | Provide guidance on ACCC CA intermediate certificate presentation| Issue [#182](https://github.com/cdr-register/register/issues/182) raised. Will be worked through the decision proposal process | IH
+| CRTD.43 | 07/07/21 | JWKS endpoint behaving differently in CTS and production| Raised internally | IH
+| CRTD.44 | 07/07/21 | CTS expecting scopes relevant for majors to be present in non-major responses| Raised Internally | IH
+| CRTD.45 | 21/07/21 | Look at how to decouple test cases so that participants can execute them in parallel | Raised Internally | IH
+| CRTD.46 | 04/08/21 | Workarounds to complete CTS (ADR) | New / Raised Internally | IH
+| CRTD.37 | 02/06/21 | ACCC to look at improvements to encourage participant solutions to be built with greater lead time prior to compliance dates | Covered in 37 | IH
+
+## Upcoming Decision Proposals
+* Feedback 180: Signing/Encryption algorithm negotiation use cases need to be explicitly defined [#180](https://github.com/cdr-register/register/issues/180)
+* PPID & Sector_Identifier_Uri further work: https://github.com/cdr-register/register/issues/183
+* Intermediate ACCC CA certificate presentation guidance required [#182](https://github.com/cdr-register/register/issues/182)
+* Use cases for configuration changes in the ecosystem impacting consent
+
+## Issues for Discussion
+* Expectations for private key rotation when rotating a certificate [#185](https://github.com/cdr-register/register/issues/185)
+
+
+## CTS Support
+Open forum to discuss CTS related issues
+* MTLS Error handling when presented with missing/invalid client certificates
+
+## Presentation
+* Enhanced Error Handling in the CTS
+
+
+## Any other business
