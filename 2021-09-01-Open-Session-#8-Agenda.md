@@ -7,6 +7,7 @@
 
 
 **CDR Register Design Reference:** https://cdr-register.github.io/register
+** CTS Scenarios:** https://cdr-support.zendesk.com/hc/en-us/articles/900004178766-Updated-list-of-Scenarios
 
 
 ## Agenda
