@@ -1,5 +1,5 @@
 
-**Date and time:** 15/09/2021, 2:00pm - 3.00pm AEST
+**Date and time:** 29/09/2021, 2:00pm - 3.00pm AEST
 
 **Chair:**  Elizabeth Arnold
 
@@ -54,10 +54,9 @@ Provide a forum to address design, documentation and support questions for Consu
 
 | ID | Date raised | Description | Status | Responsible
 | ------------- | ------------- |------------- |------------- |------------- |
-| CRTD.32 | 21/04/21 | Define strategy for ecosystem to define JWKS key management best practice <br /> To be covered in the JWKS in ecosystem documentation | On Hold | IH
 | CRTD.33 | 12/05/21 | Collaborate on use cases for configuration changes in the ecosystem impacting consent. <br />Decision Proposal work to be scheduled for next quarter | On Hold | IH
 | CRTD.39 | 02/06/21 | ACCC to consider testing strategy improvements for the ecosystem | In Progress | IH
-| CRTD.48 | 15/09/21 | ACCC to consider testing strategy improvements for the ecosystem | Issue [#189](https://github.com/cdr-register/register/issues/189) raised <br /> Addressing in maintenance <br />iteration [#9](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues) | IH
+| CRTD.48 | 15/09/21 | RegisterDataHolderAuth schema in GetDataHolderBrands descriptions to be clarified | Issue [#189](https://github.com/cdr-register/register/issues/189) raised <br /> Addressing in maintenance <br />iteration [#9](https://github.com/ConsumerDataStandardsAustralia/standards-maintenance/issues) | IH
 | CRTD.49 | 15/09/21 | Publish article JWKS in the Ecosystem | New | IH
 
 
@@ -77,7 +76,7 @@ Provide a forum to address design, documentation and support questions for Consu
 | CRTD.46 | 04/08/21 | Workarounds to complete CTS (ADR) | New / Raised Internally | IH
 | CRTD.37 | 02/06/21 | ACCC to look at improvements to encourage participant solutions to be built with greater lead time prior to compliance dates | Covered in 39 | IH
 | CRTD.47 | 18/08/21 | Improve accessibility to the CTS scenarios document | Complete | EA
-
+| CRTD.32 | 21/04/21 | Define strategy for ecosystem to define JWKS key management best practice <br /> To be covered in the JWKS in ecosystem documentation | Closed | IH
 
 ## Upcoming Decision Proposals
 Focus on decision proposals will occur after merging of the standards
@@ -88,6 +87,18 @@ Focus on decision proposals will occur after merging of the standards
 * Use cases for configuration changes in the ecosystem
 
 ## Issues for Discussion
+**[Issue 174](https://github.com/cdr-register/register/issues/174): Update Register APIs to search for and differentiate between archived entities**
+
+Due to capacity issues with the RAAP team and planning alignment of similar changes, it is proposed this issue be deferred and group this into API changes for energy which will be documented in a decision proposal.
+
+**[Issue 126](https://github.com/cdr-register/register/issues/126): Consider changing statement in Certificate Management about the use of ACCC CA issued certificates for ADR end points**
+
+The definition in the Register design simply reflects the CDS, where either a public or ACCC CA issued certificate can be used to secure TLS endpoints. Propose that this issue be included in scope of the upcoming the threat modelling decision proposal given the relationship to that security review work.
+
+
+**[Issue 123](https://github.com/cdr-register/register/issues/123): Consider identicons to allow DHs to provide multiple attributes to map to individual accreditations**
+
+
 
 ## CTS Demo - Enhanced UI for test scenario logging
 
