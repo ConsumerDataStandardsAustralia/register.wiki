@@ -21,6 +21,7 @@
 * Outstanding Actions
 * Upcoming Decision Proposals
 * Issues for Discussion
+* Participant Tooling - Mock Register, Data Holder and Data Recipient
 * CTS Support
 * Any other business
 
@@ -86,6 +87,7 @@ Focus on decision proposals will occur after merging of the standards
 
 ## Issues for Discussion
 
+## Participant Tooling - Mock Register, Data Holder and Data Recipient
 
 ## CTS Support
 Open forum to discuss CTS related issues
