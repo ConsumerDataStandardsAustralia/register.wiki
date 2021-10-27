@@ -58,7 +58,7 @@ Presentations or demonstrations will occur during the Thursday Implementation Wo
 
 | ID | Date raised | Description | Status | Responsible
 | ------------- | ------------- |------------- |------------- |------------- |
-| CRTD.33 | 12/05/21 | Collaborate on use cases for configuration changes in the ecosystem impacting consent. <br />Decision Proposal work to be scheduled for next quarter | To be transferred to DSB | IH
+| CRTD.33 | 12/05/21 | Collaborate on use cases for configuration changes in the ecosystem impacting consent. <br />Decision Proposal work to be scheduled for next quarter | To be left with the ACCC | IH
 | CRTD.39 | 02/06/21 | ACCC to consider testing strategy improvements for the ecosystem | In Progress | IH
 | CRTD.49 | 15/09/21 | Publish article JWKS in the Ecosystem | To be transferred to DSB| IH
 
