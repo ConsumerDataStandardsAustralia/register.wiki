@@ -92,7 +92,7 @@ Focus on decision proposals will occur after merging of the standards
 * Use cases for configuration changes in the ecosystem
 
 ## Issues for Discussion
-* ID Token fields
+* ID Token fields - refresh_token_expires_at expected as part of the id_token
 * UserInfo endpoint exposing CDR Data
 
 ## CTS Support
